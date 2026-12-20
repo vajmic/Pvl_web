@@ -10,8 +10,8 @@
     "monthGraphUrl": "https://www.pvl.cz/portal/Nadrze/Images/grafy/GrafMesicni_1_VLL1_cz.png",
     "monthGraphFile": "VLL1_month.png",
     "monthError": null,
-    "fetchedAt": "2026-12-20T18:47:33.042082+00:00",
-    "timestamp": "20.12.2026 19:30",
+    "fetchedAt": "2026-12-20T21:57:42.838840+00:00",
+    "timestamp": "20.12.2026 22:50",
     "level": 721.64,
     "volume": 145.59,
     "inflow": 6.9,
@@ -25,19 +25,39 @@
     "storageSource": null,
     "series": [
       {
-        "timestamp": "20.12.2026 19:30",
+        "timestamp": "20.12.2026 22:50",
+        "level": 721.64,
+        "outflow": 20.12
+      },
+      {
+        "timestamp": "20.12.2026 22:30",
         "level": 721.64,
         "outflow": 1.52
       },
       {
-        "timestamp": "20.12.2026 19:20",
+        "timestamp": "20.12.2026 22:20",
         "level": 721.64,
-        "outflow": 7.33
+        "outflow": 1.52
       },
       {
-        "timestamp": "20.12.2026 19:10",
+        "timestamp": "20.12.2026 22:10",
         "level": 721.64,
-        "outflow": 25.18
+        "outflow": 1.52
+      },
+      {
+        "timestamp": "20.12.2026 22:00",
+        "level": 721.64,
+        "outflow": 1.52
+      },
+      {
+        "timestamp": "20.12.2026 21:00",
+        "level": 721.64,
+        "outflow": 1.52
+      },
+      {
+        "timestamp": "20.12.2026 20:00",
+        "level": 721.64,
+        "outflow": 1.52
       },
       {
         "timestamp": "20.12.2026 19:00",
@@ -142,21 +162,6 @@
       {
         "timestamp": "19.12.2026 23:00",
         "level": 721.63,
-        "outflow": 1.52
-      },
-      {
-        "timestamp": "19.12.2026 22:00",
-        "level": 721.63,
-        "outflow": 1.52
-      },
-      {
-        "timestamp": "19.12.2026 21:00",
-        "level": 721.63,
-        "outflow": 1.52
-      },
-      {
-        "timestamp": "19.12.2026 20:00",
-        "level": 721.64,
         "outflow": 1.52
       },
       {
@@ -192,19 +197,39 @@
     ],
     "series24h": [
       {
-        "timestamp": "20.12.2026 19:30",
+        "timestamp": "20.12.2026 22:50",
+        "level": 721.64,
+        "outflow": 20.12
+      },
+      {
+        "timestamp": "20.12.2026 22:30",
         "level": 721.64,
         "outflow": 1.52
       },
       {
-        "timestamp": "20.12.2026 19:20",
+        "timestamp": "20.12.2026 22:20",
         "level": 721.64,
-        "outflow": 7.33
+        "outflow": 1.52
       },
       {
-        "timestamp": "20.12.2026 19:10",
+        "timestamp": "20.12.2026 22:10",
         "level": 721.64,
-        "outflow": 25.18
+        "outflow": 1.52
+      },
+      {
+        "timestamp": "20.12.2026 22:00",
+        "level": 721.64,
+        "outflow": 1.52
+      },
+      {
+        "timestamp": "20.12.2026 21:00",
+        "level": 721.64,
+        "outflow": 1.52
+      },
+      {
+        "timestamp": "20.12.2026 20:00",
+        "level": 721.64,
+        "outflow": 1.52
       },
       {
         "timestamp": "20.12.2026 19:00",
@@ -310,24 +335,44 @@
         "timestamp": "19.12.2026 23:00",
         "level": 721.63,
         "outflow": 1.52
-      },
-      {
-        "timestamp": "19.12.2026 22:00",
-        "level": 721.63,
-        "outflow": 1.52
-      },
-      {
-        "timestamp": "19.12.2026 21:00",
-        "level": 721.63,
-        "outflow": 1.52
-      },
-      {
-        "timestamp": "19.12.2026 20:00",
-        "level": 721.64,
-        "outflow": 1.52
       }
     ],
     "series7d": [
+      {
+        "timestamp": "20.12.2026 22:50",
+        "level": 721.64,
+        "outflow": 20.12
+      },
+      {
+        "timestamp": "20.12.2026 22:30",
+        "level": 721.64,
+        "outflow": 1.52
+      },
+      {
+        "timestamp": "20.12.2026 22:20",
+        "level": 721.64,
+        "outflow": 1.52
+      },
+      {
+        "timestamp": "20.12.2026 22:10",
+        "level": 721.64,
+        "outflow": 1.52
+      },
+      {
+        "timestamp": "20.12.2026 22:00",
+        "level": 721.64,
+        "outflow": 1.52
+      },
+      {
+        "timestamp": "20.12.2026 21:00",
+        "level": 721.64,
+        "outflow": 1.52
+      },
+      {
+        "timestamp": "20.12.2026 20:00",
+        "level": 721.64,
+        "outflow": 1.52
+      },
       {
         "timestamp": "20.12.2026 19:30",
         "level": 721.64,
@@ -1402,24 +1447,44 @@
         "timestamp": "13.12.2026 23:00",
         "level": 721.53,
         "outflow": 1.52
-      },
-      {
-        "timestamp": "13.12.2026 22:00",
-        "level": 721.53,
-        "outflow": 1.52
-      },
-      {
-        "timestamp": "13.12.2026 21:00",
-        "level": 721.53,
-        "outflow": 1.52
-      },
-      {
-        "timestamp": "13.12.2026 20:00",
-        "level": 721.54,
-        "outflow": 1.52
       }
     ],
     "series30d": [
+      {
+        "timestamp": "20.12.2026 22:50",
+        "level": 721.64,
+        "outflow": 20.12
+      },
+      {
+        "timestamp": "20.12.2026 22:30",
+        "level": 721.64,
+        "outflow": 1.52
+      },
+      {
+        "timestamp": "20.12.2026 22:20",
+        "level": 721.64,
+        "outflow": 1.52
+      },
+      {
+        "timestamp": "20.12.2026 22:10",
+        "level": 721.64,
+        "outflow": 1.52
+      },
+      {
+        "timestamp": "20.12.2026 22:00",
+        "level": 721.64,
+        "outflow": 1.52
+      },
+      {
+        "timestamp": "20.12.2026 21:00",
+        "level": 721.64,
+        "outflow": 1.52
+      },
+      {
+        "timestamp": "20.12.2026 20:00",
+        "level": 721.64,
+        "outflow": 1.52
+      },
       {
         "timestamp": "20.12.2026 19:30",
         "level": 721.64,
@@ -5949,36 +6014,6 @@
         "timestamp": "20.11.2026 23:00",
         "level": 721.39,
         "outflow": 1.35
-      },
-      {
-        "timestamp": "20.11.2026 22:00",
-        "level": 721.42,
-        "outflow": 1.35
-      },
-      {
-        "timestamp": "20.11.2026 21:40",
-        "level": 721.42,
-        "outflow": 20.11
-      },
-      {
-        "timestamp": "20.11.2026 21:20",
-        "level": 721.4,
-        "outflow": 1.35
-      },
-      {
-        "timestamp": "20.11.2026 21:10",
-        "level": 721.4,
-        "outflow": 1.35
-      },
-      {
-        "timestamp": "20.11.2026 21:00",
-        "level": 721.38,
-        "outflow": 1.35
-      },
-      {
-        "timestamp": "20.11.2026 20:00",
-        "level": 721.42,
-        "outflow": 42.68
       }
     ]
   },
@@ -5993,10 +6028,10 @@
     "monthGraphUrl": "https://www.pvl.cz/portal/Nadrze/Images/grafy/GrafMesicni_2_VLOR_cz.png",
     "monthGraphFile": "VLOR_month.png",
     "monthError": null,
-    "fetchedAt": "2026-12-20T18:47:36.033772+00:00",
-    "timestamp": "20.12.2026 19:30",
-    "level": 334.98,
-    "volume": 349.92,
+    "fetchedAt": "2026-12-20T21:57:45.970350+00:00",
+    "timestamp": "20.12.2026 22:50",
+    "level": 335.02,
+    "volume": 350.37,
     "inflow": 31.69,
     "outflow": 0.0,
     "storageTimestamp": null,
@@ -6008,18 +6043,43 @@
     "storageSource": null,
     "series": [
       {
-        "timestamp": "20.12.2026 19:30",
-        "level": 334.98,
+        "timestamp": "20.12.2026 22:50",
+        "level": 335.02,
         "outflow": 0.0
       },
       {
-        "timestamp": "20.12.2026 19:20",
-        "level": 334.98,
+        "timestamp": "20.12.2026 22:40",
+        "level": 335.02,
         "outflow": 0.0
       },
       {
-        "timestamp": "20.12.2026 19:10",
-        "level": 334.98,
+        "timestamp": "20.12.2026 22:30",
+        "level": 335.02,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 22:20",
+        "level": 335.02,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 22:10",
+        "level": 335.02,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 22:00",
+        "level": 335.02,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 21:00",
+        "level": 335.0,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 20:00",
+        "level": 334.99,
         "outflow": 0.0
       },
       {
@@ -6125,21 +6185,6 @@
       {
         "timestamp": "19.12.2026 23:00",
         "level": 334.86,
-        "outflow": 0.0
-      },
-      {
-        "timestamp": "19.12.2026 22:00",
-        "level": 334.85,
-        "outflow": 0.0
-      },
-      {
-        "timestamp": "19.12.2026 21:00",
-        "level": 334.83,
-        "outflow": 0.0
-      },
-      {
-        "timestamp": "19.12.2026 20:00",
-        "level": 334.83,
         "outflow": 0.0
       },
       {
@@ -6175,18 +6220,43 @@
     ],
     "series24h": [
       {
-        "timestamp": "20.12.2026 19:30",
-        "level": 334.98,
+        "timestamp": "20.12.2026 22:50",
+        "level": 335.02,
         "outflow": 0.0
       },
       {
-        "timestamp": "20.12.2026 19:20",
-        "level": 334.98,
+        "timestamp": "20.12.2026 22:40",
+        "level": 335.02,
         "outflow": 0.0
       },
       {
-        "timestamp": "20.12.2026 19:10",
-        "level": 334.98,
+        "timestamp": "20.12.2026 22:30",
+        "level": 335.02,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 22:20",
+        "level": 335.02,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 22:10",
+        "level": 335.02,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 22:00",
+        "level": 335.02,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 21:00",
+        "level": 335.0,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 20:00",
+        "level": 334.99,
         "outflow": 0.0
       },
       {
@@ -6293,24 +6363,49 @@
         "timestamp": "19.12.2026 23:00",
         "level": 334.86,
         "outflow": 0.0
-      },
-      {
-        "timestamp": "19.12.2026 22:00",
-        "level": 334.85,
-        "outflow": 0.0
-      },
-      {
-        "timestamp": "19.12.2026 21:00",
-        "level": 334.83,
-        "outflow": 0.0
-      },
-      {
-        "timestamp": "19.12.2026 20:00",
-        "level": 334.83,
-        "outflow": 0.0
       }
     ],
     "series7d": [
+      {
+        "timestamp": "20.12.2026 22:50",
+        "level": 335.02,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 22:40",
+        "level": 335.02,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 22:30",
+        "level": 335.02,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 22:20",
+        "level": 335.02,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 22:10",
+        "level": 335.02,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 22:00",
+        "level": 335.02,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 21:00",
+        "level": 335.0,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 20:00",
+        "level": 334.99,
+        "outflow": 0.0
+      },
       {
         "timestamp": "20.12.2026 19:30",
         "level": 334.98,
@@ -7435,24 +7530,49 @@
         "timestamp": "13.12.2026 23:00",
         "level": 334.92,
         "outflow": 0.0
-      },
-      {
-        "timestamp": "13.12.2026 22:00",
-        "level": 334.91,
-        "outflow": 0.0
-      },
-      {
-        "timestamp": "13.12.2026 21:00",
-        "level": 334.91,
-        "outflow": 0.0
-      },
-      {
-        "timestamp": "13.12.2026 20:00",
-        "level": 334.9,
-        "outflow": 97.7
       }
     ],
     "series30d": [
+      {
+        "timestamp": "20.12.2026 22:50",
+        "level": 335.02,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 22:40",
+        "level": 335.02,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 22:30",
+        "level": 335.02,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 22:20",
+        "level": 335.02,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 22:10",
+        "level": 335.02,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 22:00",
+        "level": 335.02,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 21:00",
+        "level": 335.0,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 20:00",
+        "level": 334.99,
+        "outflow": 0.0
+      },
       {
         "timestamp": "20.12.2026 19:30",
         "level": 334.98,
@@ -12122,41 +12242,6 @@
         "timestamp": "20.11.2026 23:00",
         "level": 334.68,
         "outflow": 81.36
-      },
-      {
-        "timestamp": "20.11.2026 22:00",
-        "level": 334.69,
-        "outflow": 0.0
-      },
-      {
-        "timestamp": "20.11.2026 21:40",
-        "level": 334.69,
-        "outflow": 0.0
-      },
-      {
-        "timestamp": "20.11.2026 21:30",
-        "level": 334.69,
-        "outflow": 0.0
-      },
-      {
-        "timestamp": "20.11.2026 21:20",
-        "level": 334.68,
-        "outflow": 0.0
-      },
-      {
-        "timestamp": "20.11.2026 21:10",
-        "level": 334.69,
-        "outflow": 0.0
-      },
-      {
-        "timestamp": "20.11.2026 21:00",
-        "level": 334.69,
-        "outflow": 0.0
-      },
-      {
-        "timestamp": "20.11.2026 20:00",
-        "level": 334.68,
-        "outflow": 80.41
       }
     ]
   },
@@ -12171,10 +12256,10 @@
     "monthGraphUrl": "https://www.pvl.cz/portal/Nadrze/Images/grafy/GrafMesicni_2_VLSL_cz.png",
     "monthGraphFile": "VLSL_month.png",
     "monthError": null,
-    "fetchedAt": "2026-12-20T18:47:38.946678+00:00",
-    "timestamp": "20.12.2026 19:30",
-    "level": 263.84,
-    "volume": 196.94,
+    "fetchedAt": "2026-12-20T21:57:49.126664+00:00",
+    "timestamp": "20.12.2026 22:50",
+    "level": 263.89,
+    "volume": 197.47,
     "inflow": 1.95,
     "outflow": 0.0,
     "storageTimestamp": null,
@@ -12186,19 +12271,44 @@
     "storageSource": null,
     "series": [
       {
-        "timestamp": "20.12.2026 19:30",
+        "timestamp": "20.12.2026 22:50",
+        "level": 263.89,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 22:40",
+        "level": 263.88,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 22:30",
+        "level": 263.88,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 22:20",
+        "level": 263.87,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 22:10",
+        "level": 263.87,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 22:00",
+        "level": 263.87,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 21:00",
+        "level": 263.85,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 20:00",
         "level": 263.84,
         "outflow": 0.0
-      },
-      {
-        "timestamp": "20.12.2026 19:20",
-        "level": 263.82,
-        "outflow": 0.0
-      },
-      {
-        "timestamp": "20.12.2026 19:10",
-        "level": 263.82,
-        "outflow": 24.63
       },
       {
         "timestamp": "20.12.2026 19:00",
@@ -12303,21 +12413,6 @@
       {
         "timestamp": "19.12.2026 23:00",
         "level": 263.88,
-        "outflow": 0.0
-      },
-      {
-        "timestamp": "19.12.2026 22:00",
-        "level": 263.87,
-        "outflow": 0.0
-      },
-      {
-        "timestamp": "19.12.2026 21:00",
-        "level": 263.87,
-        "outflow": 0.0
-      },
-      {
-        "timestamp": "19.12.2026 20:00",
-        "level": 263.87,
         "outflow": 0.0
       },
       {
@@ -12353,19 +12448,44 @@
     ],
     "series24h": [
       {
-        "timestamp": "20.12.2026 19:30",
+        "timestamp": "20.12.2026 22:50",
+        "level": 263.89,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 22:40",
+        "level": 263.88,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 22:30",
+        "level": 263.88,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 22:20",
+        "level": 263.87,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 22:10",
+        "level": 263.87,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 22:00",
+        "level": 263.87,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 21:00",
+        "level": 263.85,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 20:00",
         "level": 263.84,
         "outflow": 0.0
-      },
-      {
-        "timestamp": "20.12.2026 19:20",
-        "level": 263.82,
-        "outflow": 0.0
-      },
-      {
-        "timestamp": "20.12.2026 19:10",
-        "level": 263.82,
-        "outflow": 24.63
       },
       {
         "timestamp": "20.12.2026 19:00",
@@ -12471,24 +12591,49 @@
         "timestamp": "19.12.2026 23:00",
         "level": 263.88,
         "outflow": 0.0
-      },
-      {
-        "timestamp": "19.12.2026 22:00",
-        "level": 263.87,
-        "outflow": 0.0
-      },
-      {
-        "timestamp": "19.12.2026 21:00",
-        "level": 263.87,
-        "outflow": 0.0
-      },
-      {
-        "timestamp": "19.12.2026 20:00",
-        "level": 263.87,
-        "outflow": 0.0
       }
     ],
     "series7d": [
+      {
+        "timestamp": "20.12.2026 22:50",
+        "level": 263.89,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 22:40",
+        "level": 263.88,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 22:30",
+        "level": 263.88,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 22:20",
+        "level": 263.87,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 22:10",
+        "level": 263.87,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 22:00",
+        "level": 263.87,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 21:00",
+        "level": 263.85,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 20:00",
+        "level": 263.84,
+        "outflow": 0.0
+      },
       {
         "timestamp": "20.12.2026 19:30",
         "level": 263.84,
@@ -13613,24 +13758,49 @@
         "timestamp": "13.12.2026 23:00",
         "level": 261.68,
         "outflow": 0.0
-      },
-      {
-        "timestamp": "13.12.2026 22:00",
-        "level": 261.68,
-        "outflow": 0.0
-      },
-      {
-        "timestamp": "13.12.2026 21:00",
-        "level": 261.67,
-        "outflow": 0.0
-      },
-      {
-        "timestamp": "13.12.2026 20:00",
-        "level": 261.6,
-        "outflow": 0.0
       }
     ],
     "series30d": [
+      {
+        "timestamp": "20.12.2026 22:50",
+        "level": 263.89,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 22:40",
+        "level": 263.88,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 22:30",
+        "level": 263.88,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 22:20",
+        "level": 263.87,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 22:10",
+        "level": 263.87,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 22:00",
+        "level": 263.87,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 21:00",
+        "level": 263.85,
+        "outflow": 0.0
+      },
+      {
+        "timestamp": "20.12.2026 20:00",
+        "level": 263.84,
+        "outflow": 0.0
+      },
       {
         "timestamp": "20.12.2026 19:30",
         "level": 263.84,
@@ -18309,41 +18479,6 @@
       {
         "timestamp": "20.11.2026 23:00",
         "level": 262.25,
-        "outflow": 0.0
-      },
-      {
-        "timestamp": "20.11.2026 22:00",
-        "level": 262.24,
-        "outflow": 0.0
-      },
-      {
-        "timestamp": "20.11.2026 21:40",
-        "level": 262.22,
-        "outflow": 0.0
-      },
-      {
-        "timestamp": "20.11.2026 21:30",
-        "level": 262.23,
-        "outflow": 0.0
-      },
-      {
-        "timestamp": "20.11.2026 21:20",
-        "level": 262.21,
-        "outflow": 0.0
-      },
-      {
-        "timestamp": "20.11.2026 21:10",
-        "level": 262.2,
-        "outflow": 0.0
-      },
-      {
-        "timestamp": "20.11.2026 21:00",
-        "level": 262.19,
-        "outflow": 0.0
-      },
-      {
-        "timestamp": "20.11.2026 20:00",
-        "level": 262.11,
         "outflow": 0.0
       }
     ]
