@@ -9,12 +9,12 @@
   "monthGraphUrl": "https://www.pvl.cz/portal/Nadrze/Images/grafy/GrafMesicni_2_VLSL_cz.png",
   "monthGraphFile": "VLSL_month.png",
   "monthError": null,
-  "fetchedAt": "2027-01-02T07:50:31.807821+00:00",
-  "timestamp": "02.01.2027 08:40",
-  "level": 267.31,
-  "volume": 232.57,
+  "fetchedAt": "2027-01-02T14:51:56.076342+00:00",
+  "timestamp": "02.01.2027 15:40",
+  "level": 267.37,
+  "volume": 233.27,
   "inflow": 2.71,
-  "outflow": 0.0,
+  "outflow": 93.53,
   "storageTimestamp": null,
   "storageUsed": null,
   "storageUsedPct": null,
@@ -24,24 +24,59 @@
   "storageSource": null,
   "series": [
     {
-      "timestamp": "02.01.2027 08:40",
+      "timestamp": "02.01.2027 15:40",
+      "level": 267.37,
+      "outflow": 93.53
+    },
+    {
+      "timestamp": "02.01.2027 15:30",
+      "level": 267.37,
+      "outflow": 101.14
+    },
+    {
+      "timestamp": "02.01.2027 15:20",
+      "level": 267.36,
+      "outflow": 101.05
+    },
+    {
+      "timestamp": "02.01.2027 15:10",
+      "level": 267.36,
+      "outflow": 88.25
+    },
+    {
+      "timestamp": "02.01.2027 15:00",
+      "level": 267.37,
+      "outflow": 59.56
+    },
+    {
+      "timestamp": "02.01.2027 14:00",
+      "level": 267.36,
+      "outflow": 0.0
+    },
+    {
+      "timestamp": "02.01.2027 13:00",
+      "level": 267.34,
+      "outflow": 0.0
+    },
+    {
+      "timestamp": "02.01.2027 12:00",
+      "level": 267.33,
+      "outflow": 0.0
+    },
+    {
+      "timestamp": "02.01.2027 11:00",
+      "level": 267.32,
+      "outflow": 0.0
+    },
+    {
+      "timestamp": "02.01.2027 10:00",
       "level": 267.31,
-      "outflow": 0.0
+      "outflow": 57.02
     },
     {
-      "timestamp": "02.01.2027 08:30",
+      "timestamp": "02.01.2027 09:00",
       "level": 267.31,
-      "outflow": 0.0
-    },
-    {
-      "timestamp": "02.01.2027 08:20",
-      "level": 267.3,
-      "outflow": 0.0
-    },
-    {
-      "timestamp": "02.01.2027 08:10",
-      "level": 267.3,
-      "outflow": 0.0
+      "outflow": 48.24
     },
     {
       "timestamp": "02.01.2027 08:00",
@@ -125,41 +160,6 @@
     },
     {
       "timestamp": "01.01.2027 16:00",
-      "level": 267.27,
-      "outflow": 0.0
-    },
-    {
-      "timestamp": "01.01.2027 15:00",
-      "level": 267.26,
-      "outflow": 0.0
-    },
-    {
-      "timestamp": "01.01.2027 14:00",
-      "level": 267.27,
-      "outflow": 0.0
-    },
-    {
-      "timestamp": "01.01.2027 13:00",
-      "level": 267.27,
-      "outflow": 0.0
-    },
-    {
-      "timestamp": "01.01.2027 12:00",
-      "level": 267.27,
-      "outflow": 0.0
-    },
-    {
-      "timestamp": "01.01.2027 11:00",
-      "level": 267.27,
-      "outflow": 0.0
-    },
-    {
-      "timestamp": "01.01.2027 10:00",
-      "level": 267.26,
-      "outflow": 0.0
-    },
-    {
-      "timestamp": "01.01.2027 09:00",
       "level": 267.27,
       "outflow": 0.0
     },
@@ -196,24 +196,59 @@
   ],
   "series24h": [
     {
-      "timestamp": "02.01.2027 08:40",
+      "timestamp": "02.01.2027 15:40",
+      "level": 267.37,
+      "outflow": 93.53
+    },
+    {
+      "timestamp": "02.01.2027 15:30",
+      "level": 267.37,
+      "outflow": 101.14
+    },
+    {
+      "timestamp": "02.01.2027 15:20",
+      "level": 267.36,
+      "outflow": 101.05
+    },
+    {
+      "timestamp": "02.01.2027 15:10",
+      "level": 267.36,
+      "outflow": 88.25
+    },
+    {
+      "timestamp": "02.01.2027 15:00",
+      "level": 267.37,
+      "outflow": 59.56
+    },
+    {
+      "timestamp": "02.01.2027 14:00",
+      "level": 267.36,
+      "outflow": 0.0
+    },
+    {
+      "timestamp": "02.01.2027 13:00",
+      "level": 267.34,
+      "outflow": 0.0
+    },
+    {
+      "timestamp": "02.01.2027 12:00",
+      "level": 267.33,
+      "outflow": 0.0
+    },
+    {
+      "timestamp": "02.01.2027 11:00",
+      "level": 267.32,
+      "outflow": 0.0
+    },
+    {
+      "timestamp": "02.01.2027 10:00",
       "level": 267.31,
-      "outflow": 0.0
+      "outflow": 57.02
     },
     {
-      "timestamp": "02.01.2027 08:30",
+      "timestamp": "02.01.2027 09:00",
       "level": 267.31,
-      "outflow": 0.0
-    },
-    {
-      "timestamp": "02.01.2027 08:20",
-      "level": 267.3,
-      "outflow": 0.0
-    },
-    {
-      "timestamp": "02.01.2027 08:10",
-      "level": 267.3,
-      "outflow": 0.0
+      "outflow": 48.24
     },
     {
       "timestamp": "02.01.2027 08:00",
@@ -299,44 +334,64 @@
       "timestamp": "01.01.2027 16:00",
       "level": 267.27,
       "outflow": 0.0
-    },
-    {
-      "timestamp": "01.01.2027 15:00",
-      "level": 267.26,
-      "outflow": 0.0
-    },
-    {
-      "timestamp": "01.01.2027 14:00",
-      "level": 267.27,
-      "outflow": 0.0
-    },
-    {
-      "timestamp": "01.01.2027 13:00",
-      "level": 267.27,
-      "outflow": 0.0
-    },
-    {
-      "timestamp": "01.01.2027 12:00",
-      "level": 267.27,
-      "outflow": 0.0
-    },
-    {
-      "timestamp": "01.01.2027 11:00",
-      "level": 267.27,
-      "outflow": 0.0
-    },
-    {
-      "timestamp": "01.01.2027 10:00",
-      "level": 267.26,
-      "outflow": 0.0
-    },
-    {
-      "timestamp": "01.01.2027 09:00",
-      "level": 267.27,
-      "outflow": 0.0
     }
   ],
   "series7d": [
+    {
+      "timestamp": "02.01.2027 15:40",
+      "level": 267.37,
+      "outflow": 93.53
+    },
+    {
+      "timestamp": "02.01.2027 15:30",
+      "level": 267.37,
+      "outflow": 101.14
+    },
+    {
+      "timestamp": "02.01.2027 15:20",
+      "level": 267.36,
+      "outflow": 101.05
+    },
+    {
+      "timestamp": "02.01.2027 15:10",
+      "level": 267.36,
+      "outflow": 88.25
+    },
+    {
+      "timestamp": "02.01.2027 15:00",
+      "level": 267.37,
+      "outflow": 59.56
+    },
+    {
+      "timestamp": "02.01.2027 14:00",
+      "level": 267.36,
+      "outflow": 0.0
+    },
+    {
+      "timestamp": "02.01.2027 13:00",
+      "level": 267.34,
+      "outflow": 0.0
+    },
+    {
+      "timestamp": "02.01.2027 12:00",
+      "level": 267.33,
+      "outflow": 0.0
+    },
+    {
+      "timestamp": "02.01.2027 11:00",
+      "level": 267.32,
+      "outflow": 0.0
+    },
+    {
+      "timestamp": "02.01.2027 10:00",
+      "level": 267.31,
+      "outflow": 57.02
+    },
+    {
+      "timestamp": "02.01.2027 09:00",
+      "level": 267.31,
+      "outflow": 48.24
+    },
     {
       "timestamp": "02.01.2027 08:40",
       "level": 267.31,
@@ -1364,6 +1419,61 @@
     }
   ],
   "series30d": [
+    {
+      "timestamp": "02.01.2027 15:40",
+      "level": 267.37,
+      "outflow": 93.53
+    },
+    {
+      "timestamp": "02.01.2027 15:30",
+      "level": 267.37,
+      "outflow": 101.14
+    },
+    {
+      "timestamp": "02.01.2027 15:20",
+      "level": 267.36,
+      "outflow": 101.05
+    },
+    {
+      "timestamp": "02.01.2027 15:10",
+      "level": 267.36,
+      "outflow": 88.25
+    },
+    {
+      "timestamp": "02.01.2027 15:00",
+      "level": 267.37,
+      "outflow": 59.56
+    },
+    {
+      "timestamp": "02.01.2027 14:00",
+      "level": 267.36,
+      "outflow": 0.0
+    },
+    {
+      "timestamp": "02.01.2027 13:00",
+      "level": 267.34,
+      "outflow": 0.0
+    },
+    {
+      "timestamp": "02.01.2027 12:00",
+      "level": 267.33,
+      "outflow": 0.0
+    },
+    {
+      "timestamp": "02.01.2027 11:00",
+      "level": 267.32,
+      "outflow": 0.0
+    },
+    {
+      "timestamp": "02.01.2027 10:00",
+      "level": 267.31,
+      "outflow": 57.02
+    },
+    {
+      "timestamp": "02.01.2027 09:00",
+      "level": 267.31,
+      "outflow": 48.24
+    },
     {
       "timestamp": "02.01.2027 08:40",
       "level": 267.31,
